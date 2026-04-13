@@ -1,0 +1,14 @@
+# 数据库文件
+*.db
+
+# 生成的报告
+scan_report.html
+test_*.html
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 虚拟环境
+venv/
+env/
